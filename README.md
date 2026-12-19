@@ -14,7 +14,7 @@ Minha jornada pelo mundo de tecnologia me levou a descobrir o mundo da **Ciberse
 | Implementação de um SIEM e Análise de logs          | <a href="https://github.com/dd-pinheiro/Ambiente_SIEM-Elasticsearch-Logstash">Ambiente SIEM - ELK stack (Elastic Search e Logstash)</a>|
 | Monitoração de Tráfego de rede e Detecção de ameaças | <a href="https://github.com/dd-pinheiro/Ambiente_SIEM-Elasticsearch-Logstash">Ambiente SIEM - ELK stack (Elastic Search e Logstash)</a>|
 | Resposta a Incidentes e mitigação de ameaças      | <a href="https://github.com/dd-pinheiro/Ambiente_SIEM-Elasticsearch-Logstash">Ambiente SIEM - ELK stack (Elastic Search e Logstash) |
-| Automação e Scripting para varreduras e *Threat Detection* | <a href="https://github.com/dd-pinheiro/SecurityAudit-Tools">Ferramentas Python - Varredura e Detecção de ameaças |
+| Automação e Scripting para varreduras e *Threat Detection* | <a href="https://github.com/dd-pinheiro/Device-Detection">Ferramentas Python - Varredura e Detecção de ameaças |
 | Network Security | <a href="https://github.com/dd-pinheiro/Projeto-redes-Cibersecurity">Projeto-redes-Cibersecurity |
 
 ## Tecnologias
